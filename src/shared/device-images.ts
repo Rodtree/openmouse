@@ -299,4 +299,3 @@ export const UNKNOWN_KEYBOARD_FILENAME = "unknown-keyboard.png";
 export function isUnknownDevice(device: HIDDevice | null | undefined, displayName = ""): boolean {
   return resolveDeviceImageFilename(device, displayName) === UNKNOWN_DEVICE_FILENAME;
 }
-
