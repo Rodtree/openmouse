@@ -212,6 +212,11 @@ render for the X2 v2 [Red Edition] Gaming Mouse (top-down view of the Medium
 shell), cropped to the mouse, resized, and centered on a transparent canvas.
 Confirm redistribution terms before including it in a public release package.
 
+`attackshark-rs3-ultra.png` is reserved for the Attack Shark RS3 Ultra name
+fallback. The mapping is in place, but the image must be supplied and uploaded
+to the `openmouse-devices` bucket by a maintainer after its redistribution
+rights are confirmed; until then the panel falls back to the placeholder.
+
 `wlmouse-beast-max.png` is the black colorway, extracted from WL Mouse Hub
 (`gm.wlmouse.gg`, the official WLMouse configurator) after pairing a Beast Max
 over WebHID — the driver only serves the connected device's own product
@@ -302,3 +307,4 @@ no colour, keycaps, legends or shading carried over. It is committed at
 `public/devices/unknown-keyboard.png` and served from the repo until a
 maintainer uploads it to the bucket; then drop its `LOCAL_OVERRIDES` entry in
 `src/shared/device-images.ts` and point the tests at `CDN + "unknown-keyboard.png"`.
+
