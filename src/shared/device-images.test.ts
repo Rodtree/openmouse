@@ -402,4 +402,3 @@ test("Rival 650 diagram does not replace the generic product artwork", () => {
     assert.equal(isUnknownDevice(device, "SteelSeries Rival 650 Wireless"), true);
   }
 });
-
